@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Yuyan 👀 
+👋 Hi, I’m Yuyan 👀 
 
 This project is under active development.
 
