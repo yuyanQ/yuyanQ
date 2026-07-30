@@ -1,5 +1,22 @@
 - 👋 Hi, I’m Yuyan 👀 
 
+This project is under active development.
+
+Features may change without prior notice.
+
+Some modules are stable.
+Some are experimental.
+Some have been deprecated.
+
+Pull requests from life are welcome.
+
+Known bugs exist.
+
+The maintainer is trying her best.
+
+Last updated: This moment.
+
+Next update: Unknown.
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
